@@ -1,11 +1,9 @@
+This example demonstrates the usage of script messages that supported by `dyn_menu.lua`.
+
 **test.lua:**
 ```lua
 local utils = require('mp.utils')
 local msg = require('mp.msg')
-
-mp.register_script_message('menu-get-reply', function(data)
-	msg.info('reply: ' .. data)
-end)
 
 local menu = {
 	type='submenu',
@@ -14,6 +12,10 @@ local menu = {
 		{title='bar', cmd='show-text bar'},
 	},
 }
+
+mp.register_script_message('menu-get-reply', function(data)
+	msg.info('reply: ' .. data)
+end)
 
 mp.register_script_message('menu-ready', function()
 	mp.commandv('script-message-to', 'dyn_menu', 'get', 'audio-devices', mp.get_script_name())
