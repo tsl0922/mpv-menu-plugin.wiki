@@ -27,6 +27,6 @@ end)
 **input.conf:**
 ```
 _           ignore                            #menu: Audio Devices #@audio-devices
-r           script-binding recentmenu/open    #menu: Recent #@recent
+_           script-binding recentmenu/open    #menu: Recent #@recent
 _           ignore                            #menu: Chapters #@chapters
 ```
