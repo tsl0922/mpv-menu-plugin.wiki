@@ -16,11 +16,10 @@ To use it, put `dialog.lua` in your mpv `scripts` folder and add these lines to 
 ```
 Ctrl+o      script-message-to dialog open            #menu: Open > Files...
 Ctrl+O      script-message-to dialog open-folder     #menu: Open > Folder...
+_           script-message-to dialog add-playlist    #menu: Open > Add To Playlist...
 Ctrl+v      script-message-to dialog open-clipboard  #menu: Open > Clipboard
 
 _           script-message-to dialog add-sub         #menu: Tracks > Add Subtitle
 _           script-message-to dialog add-video       #menu: Tracks > Add Video
 _           script-message-to dialog add-audio       #menu: Tracks > Add Audio
-
-_           script-message-to dialog add-playlist    #menu: Playlist > Add Files
 ```
