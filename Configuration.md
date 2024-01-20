@@ -1,6 +1,6 @@
 > [!TIP]
 > - Want a usable full config example? [Check this gist](https://gist.github.com/tsl0922/8989aa32994b0448a2652ee260348a35).
-> - You may define custom keywords and update menu with [message](#messages).
+> - You may define custom keywords and update menu with [message](https://github.com/tsl0922/mpv-menu-plugin/wiki/Scripting#messages).
 
 ### input.conf
 
