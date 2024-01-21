@@ -6,8 +6,8 @@ Everyone can update the wiki pages here, feel free to add your own content that 
 
 Places to find mpv scripts and documents:
 
-- mpv [Manual](https://mpv.io/manual/stable)
-- mpv [Wiki](https://github.com/mpv-player/mpv/wiki)
+- [mpv Manual](https://mpv.io/manual/stable)
+- [mpv Wiki](https://github.com/mpv-player/mpv/wiki)
 - [User Scripts](https://github.com/mpv-player/mpv/wiki/User-Scripts)
 - [awesome-mpv](https://github.com/stax76/awesome-mpv)
 
