@@ -63,7 +63,7 @@ Default file name for save dialog.
 
 Retrieves data from the clipboard (text only).
 
-The result is replied via: `srcript-message-to <src> clipboard-get-reply <text>`.
+The result is replied via: `script-message-to <src> clipboard-get-reply <text>`.
 
 ##### `clipboard/set <text>`
 
@@ -73,25 +73,25 @@ Places data on the clipboard (text only).
 
 Show an open dialog.
 
-The result is replied via: `srcript-message-to <src> dialog-open-reply <path>`.
+The result is replied via: `script-message-to <src> dialog-open-reply <path>`.
 
 ##### `dialog/open-multi <src>`
 
 Show an open dialog that can select multiple files.
 
-The result is replied via: `srcript-message-to <src> dialog-open-multi-reply <path1> <path2> ...`.
+The result is replied via: `script-message-to <src> dialog-open-multi-reply <path1> <path2> ...`.
 
 ##### `dialog/open-folder <src>`
 
 Show an open dialog that can select folder only.
 
-The result is replied via: `srcript-message-to <src> dialog-open-folder-reply <path>`.
+The result is replied via: `script-message-to <src> dialog-open-folder-reply <path>`.
 
 ##### `dialog/save <src>`
 
 Show a save dialog.
 
-The result is replied via: `srcript-message-to <src> dialog-save-reply <path>`.
+The result is replied via: `script-message-to <src> dialog-save-reply <path>`.
 
 #### Script Messages supported by `dyn_menu.lua`:
 
@@ -103,7 +103,7 @@ Broadcasted when `dyn_menu.lua` has initialized itself.
 
 Get the menu item structure of `keyword`.
 
-The result is replied via: `srcript-message-to <src> menu-get-reply <json>`.
+The result is replied via: `script-message-to <src> menu-get-reply <json>`.
 
 ```json
 {
