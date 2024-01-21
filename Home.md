@@ -1,4 +1,19 @@
-### Scripts that integrate with this plugin
+Welcome to the mpv-menu-plugin wiki!
+
+Everyone can update the wiki pages here, feel free to add your own content that may be useful to others.
+
+## Links
+
+Places to find mpv scripts and documents:
+
+- mpv [Manual](https://mpv.io/manual/stable)
+- mpv [Wiki](https://github.com/mpv-player/mpv/wiki)
+- [User Scripts](https://github.com/mpv-player/mpv/wiki/User-Scripts)
+- [awesome-mpv](https://github.com/stax76/awesome-mpv)
+
+## Useful Scripts
+
+Scripts that integrate with this plugin:
 
 - [dyn_menu.lua](https://github.com/tsl0922/mpv-menu-plugin/blob/main/lua/dyn_menu.lua)
 - [dialog.lua](https://github.com/tsl0922/mpv-menu-plugin/wiki/File-Dialog)
