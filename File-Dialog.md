@@ -15,15 +15,21 @@ To use it, put `dialog.lua` in your mpv `scripts` folder and add these lines to 
 ```
 Ctrl+o      script-message-to dialog open            #menu: Open > Files...
 Ctrl+O      script-message-to dialog open-folder     #menu: Open > Folder...
-Ctrl+v      script-message-to dialog open-clipboard  #menu: Open > Clipboard
 _           script-message-to dialog open append     #menu: Open > Add To Playlist...
+_           ignore                                   #menu: Open > -
+Ctrl+o      script-message-to dialog open bd-iso     #menu: Open > Bluray ISO...
+Ctrl+o      script-message-to dialog open dvd-iso    #menu: Open > DVD ISO...
+_           ignore                                   #menu: Open > -
+Ctrl+v      script-message-to dialog open-clipboard  #menu: Open > Clipboard
+_           ignore                                   #menu: -
+
+_           script-message-to dialog open add-sub    #menu: Tracks > Add Subtitle
+_           script-message-to dialog open add-video  #menu: Tracks > Add Video
+_           script-message-to dialog open add-audio  #menu: Tracks > Add Audio
+_           ignore                                   #menu: -
 
 _           script-message-to dialog open-clipboard append    #menu: Clipboard > Add To Playlist
 _           script-message-to dialog open-clipboard add-sub   #menu: Clipboard > Add to Subtitle Track
 _           script-message-to dialog open-clipboard add-video #menu: Clipboard > Add to Video Track
 _           script-message-to dialog open-clipboard add-audio #menu: Clipboard > Add to Audio Track
-
-_           script-message-to dialog open add-sub             #menu: Tracks > Add Subtitle
-_           script-message-to dialog open add-video           #menu: Tracks > Add Video
-_           script-message-to dialog open add-audio           #menu: Tracks > Add Audio
 ```
