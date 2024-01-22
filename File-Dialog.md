@@ -32,4 +32,7 @@ _           script-message-to dialog open-clipboard append    #menu: Clipboard >
 _           script-message-to dialog open-clipboard add-sub   #menu: Clipboard > Add to Subtitle Track
 _           script-message-to dialog open-clipboard add-video #menu: Clipboard > Add to Video Track
 _           script-message-to dialog open-clipboard add-audio #menu: Clipboard > Add to Audio Track
+_           ignore                                            #menu: -
+
+_           script-message-to dialog set-clipboard ${path}  #menu: Tools > Copy File Path
 ```
