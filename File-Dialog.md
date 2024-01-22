@@ -3,8 +3,8 @@
 ### Features
 
 - common file filters
+- open files/folder (from clipboard)
 - open bluray/dvd iso or dir
-- open from clipboard
 - add files to video/audio/sub track (from clipboard)
 - add files to playlist (from clipboard)
 - set clipboard from [Property Expansion](https://mpv.io/manual/stable/#property-expansion)
