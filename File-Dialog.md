@@ -7,6 +7,7 @@
 - open from clipboard
 - add files to video/audio/sub track (from clipboard)
 - add files to playlist (from clipboard)
+- set clipboard from [Property Expansion](https://mpv.io/manual/stable/#property-expansion)
 
 ### Usage
 
