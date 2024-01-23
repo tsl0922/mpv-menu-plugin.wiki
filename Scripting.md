@@ -46,7 +46,7 @@ local file_types = {
 
 #### `user-data/menu/dialog/default-path`
 
-Default path for open and save dialog.
+Default folder for open and save dialog, if there is not a recently used folder value available.
 
 #### `user-data/menu/dialog/default-name`
 
