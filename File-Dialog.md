@@ -8,6 +8,8 @@
 - add files to video/audio/sub track (from clipboard)
 - add files to playlist (from clipboard)
 - set clipboard from [Property Expansion](https://mpv.io/manual/stable/#property-expansion)
+- save playlist as m3u8 file
+- save dialog for screenshot
 
 ### Usage
 
