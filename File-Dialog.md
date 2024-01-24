@@ -37,5 +37,6 @@ _           ignore                                            #menu: -
 
 _           script-message-to dialog set-clipboard ${path}      #menu: Tools > Copy File Path
 _           script-message-to dialog set-clipboard ${metadata}  #menu: Tools > Copy Metadata
-_           script-message-to dialog set-clipboard ${playlist}  #menu: Tools > Copy Playlist
+_           script-message-to dialog save playlist              #menu: Tools > Save Playlist
+_           script-message-to dialog save screenshot            #menu: Tools > Save screenshot
 ```
