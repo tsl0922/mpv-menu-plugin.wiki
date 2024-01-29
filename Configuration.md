@@ -20,13 +20,10 @@ The menu syntax is similar to [mpv.net](https://github.com/mpvnet-player/mpv.net
     - `#@audio-devices`: audio device list
     - `#@playlist`: playlist
     - `#@profiles`: profile list
-  - use `#@prop:check` to check menu item if property type and value is:
-    - `boolean`: `true`
-    - `string`: not empty
-    - `number`: not zero
-    - `table`: not empty
-    - none of above: not `nil`
-  - `#@prop:check!` is the reverse form of `#@prop:check`
+  - use `#@state=<expr>` to update menu state:
+    - `<expr>` is like the `profile-cond` option in [Conditional auto profiles](https://mpv.io/manual/master/#conditional-auto-profiles)
+    - the result of `<expr>` should be comma seprated state string
+    - supported states: `checked` / `disabled` / `hidden`
 - use `_` if no keybinding
 - use `ignore` if no command
 
