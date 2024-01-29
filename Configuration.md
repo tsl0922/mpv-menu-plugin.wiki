@@ -34,7 +34,7 @@ _       ignore              #menu: Tracks #@tracks
 _       ignore              #menu: Chapters #@chapters
 _       ignore              #menu: Editions #@editions
 _       ignore              #menu: -
-_       cycle mute          #menu: Audio > Mute #@mute:check
+_       cycle mute          #menu: Audio > Mute #@state=(mute and 'checked')
 _       ignore              #menu: Audio > Devices #@audio-devices
 ```
 
