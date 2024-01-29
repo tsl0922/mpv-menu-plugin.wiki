@@ -30,3 +30,5 @@ _           ignore                            #menu: Audio Devices #@audio-devic
 _           script-binding recentmenu/open    #menu: Recent #@recent
 _           ignore                            #menu: Chapters #@chapters
 ```
+
+**See also:** https://github.com/tsl0922/mpv-menu-plugin/tree/main/lua
