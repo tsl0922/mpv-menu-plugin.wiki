@@ -95,6 +95,9 @@ The result is replied via: `script-message-to <src> dialog-save-reply <path>`.
 
 #### Script Messages supported by `dyn_menu.lua`:
 
+> [!NOTE]
+> If there're multiple instances of a `keyword` in `input.conf`, only the last one will take effect for `get` / `update`.
+
 ##### `menu-ready`
 
 Broadcasted when `dyn_menu.lua` has initialized itself.
