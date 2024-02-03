@@ -1,4 +1,4 @@
-[dialog.lua](https://github.com/tsl0922/mpv-menu-plugin/blob/main/lua/dialog.lua) is a simple wrapper of the dialog and clipboard [interfaces](https://github.com/tsl0922/mpv-menu-plugin/wiki/Scripting#messages).
+[dialog.lua](https://github.com/tsl0922/mpv-menu-plugin/blob/main/src/lua/dialog.lua) is a simple wrapper of the dialog and clipboard [interfaces](https://github.com/tsl0922/mpv-menu-plugin/wiki/Scripting#messages).
 
 ### Features
 
