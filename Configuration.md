@@ -38,6 +38,12 @@ _       cycle mute          #menu: Audio > Mute #@state=(mute and 'checked')
 _       ignore              #menu: Audio > Devices #@audio-devices
 ```
 
+Add a keybinding to trigger the menu (**not required after the upcoming `2.4.0` release**):
+
+```
+MBTN_RIGHT script-message-to menu show
+```
+
 ### ~~/script-opts/dyn_menu.conf
 
 - `uosc_syntax=yes`: enable [uosc](https://github.com/tomasklaen/uosc) menu syntax support.
