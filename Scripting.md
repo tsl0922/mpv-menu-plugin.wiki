@@ -110,7 +110,7 @@ The result is replied via: `script-message-to <src> dialog-save-reply <path>`.
 
 Broadcasted when `dyn_menu.lua` has initialized itself.
 
-It's recommended to use `<client-name>` as target with `script-message-to`, it will work even when a user renamed `dyn_menu.lua`.
+It's recommended to use `<client-name>` as target with `script-message-to`, it will work when `dyn_menu.lua` is renamed.
 
 ##### `get <keyword> <src>`
 
