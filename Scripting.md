@@ -59,6 +59,14 @@ Default file name for save dialog.
 
 #### Script Messages supported by `menu.dll`:
 
+##### `menu-open`
+
+Broadcasted when the menu is about to open.
+
+##### `menu-close`
+
+Broadcasted when the menu is closed.
+
 ##### `clipboard/get <src>`
 
 Retrieves data from the clipboard (text only).
@@ -98,9 +106,11 @@ The result is replied via: `script-message-to <src> dialog-save-reply <path>`.
 > [!NOTE]
 > If there're multiple instances of a `keyword` in `input.conf`, only the last one will take effect for `get` / `update`.
 
-##### `menu-ready`
+##### `menu-ready <client-name>`
 
 Broadcasted when `dyn_menu.lua` has initialized itself.
+
+It's recommended to use `<client-name>` as target with `script-message-to`, it will work even when a user renamed `dyn_menu.lua`.
 
 ##### `get <keyword> <src>`
 
