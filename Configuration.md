@@ -38,25 +38,8 @@ _       cycle mute          #menu: Audio > Mute #@state=(mute and 'checked')
 _       ignore              #menu: Audio > Devices #@audio-devices
 ```
 
-Add a keybinding to trigger the menu (required):
-
-```
-MBTN_RIGHT script-message-to menu show
-```
-
-> [!NOTE]
-> - If you changed the dll name, `script-message-to` target and conf file name should apply too.
-> - If the menu doesn't always show on mouse click, Rename other scripts that used the `menu` name.
->
-> If both `menu.dll` and `menu.lua` exists in scripts folder, one of it may be named with `menu2` by mpv,
-> `script-message-to menu show` will break when it happens on `menu.dll`.
-
-### ~~/script-opts/menu.conf
-
-- `load=no`: Disable menu load on startup.
-- `uosc=yes`: Enable [uosc](https://github.com/tomasklaen/uosc#syntax) menu syntax support.
-
 ### ~~/script-opts/dyn_menu.conf
 
+- `uosc_syntax=yes`: enable [uosc](https://github.com/tomasklaen/uosc) menu syntax support.
 - `max_title_length=80`: Limits the title length in dynamic submenu, set to 0 to disable.
 - `max_playlist_items=20`: Limit the playlist items in submenu, set to 0 to disable.
