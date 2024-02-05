@@ -59,6 +59,10 @@ Default file name for save dialog.
 
 #### Script Messages supported by `menu.dll`:
 
+##### `menu-init <client-name>`
+
+Broadcasted on start, useful for detecting plugin name.
+
 ##### `menu-open`
 
 Broadcasted when the menu is about to open.
