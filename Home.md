@@ -2,6 +2,10 @@ Welcome to the mpv-menu-plugin wiki!
 
 Everyone can update the wiki pages here, feel free to add your own content that may be useful to others.
 
+> [!NOTE]
+>
+> You should use the [latest](https://github.com/tsl0922/mpv-menu-plugin/releases/latest) version, the documents on this wiki may not always work on every versions.
+
 ## Useful Scripts
 
 Scripts that integrate with this plugin:
