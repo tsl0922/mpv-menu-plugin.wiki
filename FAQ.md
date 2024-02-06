@@ -10,6 +10,8 @@ add `MBTN_RIGHT ignore` in `input.conf`, or change `ignore` to whatever you want
 ### How to trigger menu from other script
 
 run `script-binding dyn_menu/show`.
+> [!TIP]
+> The menu won't display unless the mouse is in mpv window.
 
 ### I don't want to trigger click event when closing menu by left click
 
