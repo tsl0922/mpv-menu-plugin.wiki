@@ -38,6 +38,8 @@ _       cycle mute          #menu: Audio > Mute #@state=(mute and 'checked')
 _       ignore              #menu: Audio > Devices #@audio-devices
 ```
 
+> **NOTE:** You don't need to add a keybinding in `input.conf` to trigger menu since [2.4.0](https://github.com/tsl0922/mpv-menu-plugin/releases/tag/2.4.0) version, see also [FAQ](FAQ).
+
 ### ~~/script-opts/dyn_menu.conf
 
 - `uosc_syntax=yes`: enable [uosc](https://github.com/tomasklaen/uosc) menu syntax support.
