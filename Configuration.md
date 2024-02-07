@@ -43,6 +43,6 @@ _       ignore              #menu: Audio > Devices #@audio-devices
 ### ~~/script-opts/dyn_menu.conf
 
 - `uosc_syntax=yes`: enable [uosc](https://github.com/tomasklaen/uosc) menu syntax support.
-- `escape_title=no`: disable escaping of `&` to `&&` in title, see [Keyboard Accelerators](https://learn.microsoft.com/en-us/windows/win32/menurc/using-keyboard-accelerators).
+- `escape_title=no`: disable escaping of `&` to `&&` in title (this will enable [Keyboard Accelerators](https://learn.microsoft.com/en-us/windows/win32/menurc/keyboard-accelerators)).
 - `max_title_length=80`: Limits the title length in dynamic submenu, set to 0 to disable.
 - `max_playlist_items=20`: Limit the playlist items in submenu, set to 0 to disable.
