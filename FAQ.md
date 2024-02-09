@@ -1,5 +1,8 @@
 ### Not working or no menu displayed
 
+- check your mpv version, `0.37.0` or higher is required
+- check if the `cplugins` feature is enabled in you mpv
+  - run `mpv --msg-level=all=v`, check if the `[cplayer] Configuration:` line contains `cplugins`
 - have you defined any menu items in `input.conf`? ([#49](https://github.com/tsl0922/mpv-menu-plugin/issues/49)).
 - have you bound `MBTN_RIGHT` to other command in `input.conf`? Remove it.
 
