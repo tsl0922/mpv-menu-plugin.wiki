@@ -1,5 +1,6 @@
 ### Not working or no menu displayed
 
+- this plugin is for Windows only
 - check your mpv version, `0.37.0` or higher is required
 - check if the `cplugins` feature is enabled in you mpv
   - run `mpv --msg-level=all=v`, check if the `[cplayer] Configuration:` line contains `cplugins`
