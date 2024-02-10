@@ -7,15 +7,17 @@
 - have you defined any menu items in `input.conf`? ([#49](https://github.com/tsl0922/mpv-menu-plugin/issues/49)).
 - have you bound `MBTN_RIGHT` to other command in `input.conf`? Remove it.
 
-### How to disable the default right click binding
+### How to disable the default right click keybinding
 
 add `MBTN_RIGHT ignore` in `input.conf`, or change `ignore` to whatever you want.
 
-### How to trigger menu from other script
+### How to trigger menu from other script / keybinding
 
-run `script-binding dyn_menu/show`.
+- lua script: `mp.commandv('script-binding', 'dyn_menu/show')`
+- keybinding: add `Shift+MBTN_RIGHT script-binding dyn_menu/show` to `input.conf`
+
 > [!TIP]
-> The menu won't display unless the mouse is in mpv window.
+> If you want to trigger menu wth lua code, be aware that the menu won't display unless the mouse is in mpv window.
 
 ### I don't want to trigger click event when closing menu by left click
 
