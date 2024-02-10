@@ -17,7 +17,7 @@ add `MBTN_RIGHT ignore` in `input.conf`, or change `ignore` to whatever you want
 - keybinding: add `Shift+MBTN_RIGHT script-binding dyn_menu/show` to `input.conf`
 
 > [!TIP]
-> If you want to trigger menu wth lua code, be aware that the menu won't display unless the mouse is in mpv window.
+> If you want to trigger menu with lua code, be aware that the menu won't display unless the mouse is in mpv window.
 
 ### I don't want to trigger click event when closing menu by left click
 
