@@ -7,6 +7,10 @@
 - have you defined any menu items in `input.conf`? ([#49](https://github.com/tsl0922/mpv-menu-plugin/issues/49)).
 - have you bound `MBTN_RIGHT` to other command in `input.conf`? Remove it.
 
+### How to enable dark mode
+
+Turn on Dark mode in Windows Settings, read [Change colors in Windows](https://support.microsoft.com/en-us/windows/change-colors-in-windows-d26ef4d6-819a-581c-1581-493cfcc005fe).
+
 ### How to disable the default right click keybinding
 
 add `MBTN_RIGHT ignore` in `input.conf`, or change `ignore` to whatever you want.
