@@ -11,6 +11,7 @@ MPV_FORMAT_NODE_ARRAY
      "type"           MPV_FORMAT_STRING     (supported type: separator, submenu)
      "title"          MPV_FORMAT_STRING     (required if type is not separator)
      "cmd"            MPV_FORMAT_STRING     (optional)
+     "shortcut"       MPV_FORMAT_STRING     (optional)
      "state"          MPV_FORMAT_NODE_ARRAY[MPV_FORMAT_STRING] (supported state: checked, disabled, hidden)
      "submenu"        MPV_FORMAT_NODE_ARRAY[menu item]         (required if type is submenu)
 ```
