@@ -42,6 +42,7 @@ _       ignore              #menu: Audio > Devices #@audio-devices
 
 ### ~~/script-opts/dyn_menu.conf
 
+- `use_mpv_impl=no`: do not use mpv's menu implementation.
 - `uosc_syntax=yes`: enable [uosc](https://github.com/tomasklaen/uosc) menu syntax support.
 - `escape_title=no`: disable escaping of `&` to `&&` in title (this will enable [Keyboard Accelerators](https://learn.microsoft.com/en-us/windows/win32/menurc/keyboard-accelerators)).
 - `max_title_length=80`: Limits the title length in dynamic submenu, set to 0 to disable.
